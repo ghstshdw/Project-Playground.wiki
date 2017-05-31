@@ -4,46 +4,61 @@ A preview of what's to come.
 
 
 <TABLE ALIGN="center" BORDER="1" CELLPADDING="4">
-<TR>
-<TD>Categories</TD>
+
+<TD><b>Category</b></TD>
 <TD ALIGN="center">Projects</TD>
-<TD ALIGN="right">Status</TD>
-</TR>
-<TR>
-<TD>Mary</TD>
-<TD ALIGN="center">19</TD>
-<TD ALIGN="right">Female</TD>
+<TD ALIGN="right"><i>Status</i></TD>
 </TR>
 
-<TR>
-<TD>Mary</TD>
-<TD ALIGN="center">19</TD>
-<TD ALIGN="right">Female</TD>
-</TR>
-<TR>
-<TD>Mary</TD>
-<TD ALIGN="center">19</TD>
-<TD ALIGN="right">Female</TD>
-</TR>
-<TR>
-<TD>Mary</TD>
-<TD ALIGN="center">19</TD>
-<TD ALIGN="right">Female</TD>
-</TR>
-<TR>
-<TD>Mary</TD>
-<TD ALIGN="center">19</TD>
-<TD ALIGN="right">Female</TD>
-</TR>
-<TR>
-<TD><b>Graphics & Multimedia</b></TD>
-<TD ALIGN="center">19</TD>
+
+<TD><b>Numbers</b></TD>
+<TD ALIGN="center">32</TD>
 <TD ALIGN="right"><i>Female</i></TD>
 </TR>
-<TR>
-<TD>Games</TD>
+
+<TD><b>Text</b></TD>
+<TD ALIGN="center">32</TD>
+<TD ALIGN="right"><i>Female</i></TD>
+</TR>
+
+<TD><b>Networking</b></TD>
+<TD ALIGN="center">15</TD>
+<TD ALIGN="right"><i>Female</i></TD>
+</TR>
+
+<TD><b>Enterprise Applications</b></TD>
+<TD ALIGN="center">07</TD>
+<TD ALIGN="right"><i>Female</i></TD>
+</TR>
+
+<TD><b>Threading</b></TD>
+<TD ALIGN="center">05</TD>
+<TD ALIGN="right"><i>Female</i></TD>
+</TR>
+
+<TD><b>Web</b></TD>
+<TD ALIGN="center">18</TD>
+<TD ALIGN="right"><i>Female</i></TD>
+</TR>
+
+<TD><b>Files</b></TD>
+<TD ALIGN="center">16</TD>
+<TD ALIGN="right"><i>Female</i></TD>
+</TR>
+
+<TD><b>Databases</b></TD>
+<TD ALIGN="center">15</TD>
+<TD ALIGN="right"><i>NYS</i></TD>
+</TR>
+
+<TD><b>Graphics & Multimedia</b></TD>
+<TD ALIGN="center">16</TD>
+<TD ALIGN="right"><i>NYS</i></TD>
+</TR>
+
+<TD><b>Games</b></TD>
 <TD ALIGN="center">19</TD>
-<TD ALIGN="right">NYS</TD>
+<TD ALIGN="right"><i>NYS</i></TD>
 </TR>
 
 </TABLE>
