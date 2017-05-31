@@ -14,43 +14,43 @@ A preview of what's to come.
 <TR>
 <TD><b>Numbers</b></TD>
 <TD ALIGN="center">32</TD>
-<TD ALIGN="right"><i>Female</i></TD>
+<TD ALIGN="right"><i>NYS</i></TD>
 </TR>
 
 <TR>
 <TD><b>Text</b></TD>
 <TD ALIGN="center">32</TD>
-<TD ALIGN="right"><i>Female</i></TD>
+<TD ALIGN="right"><i>NYS</i></TD>
 </TR>
 
 <TR>
 <TD><b>Networking</b></TD>
 <TD ALIGN="center">15</TD>
-<TD ALIGN="right"><i>Female</i></TD>
+<TD ALIGN="right"><i>NYS</i></TD>
 </TR>
 
 <TR>
 <TD><b>Enterprise Applications</b></TD>
 <TD ALIGN="center">07</TD>
-<TD ALIGN="right"><i>Female</i></TD>
+<TD ALIGN="right"><i>NYS</i></TD>
 </TR>
 
 <TR>
 <TD><b>Threading</b></TD>
 <TD ALIGN="center">05</TD>
-<TD ALIGN="right"><i>Female</i></TD>
+<TD ALIGN="right"><i>NYS</i></TD>
 </TR>
 
 <TR>
 <TD><b>Web</b></TD>
 <TD ALIGN="center">18</TD>
-<TD ALIGN="right"><i>Female</i></TD>
+<TD ALIGN="right"><i>NYS</i></TD>
 </TR>
 
 <TR>
 <TD><b>Files</b></TD>
 <TD ALIGN="center">16</TD>
-<TD ALIGN="right"><i>Female</i></TD>
+<TD ALIGN="right"><i>NYS</i></TD>
 </TR>
 
 <TR>
