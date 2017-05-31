@@ -38,7 +38,7 @@ A preview of what's to come.
 <TR>
 <TD><b>Graphics & Multimedia</b></TD>
 <TD ALIGN="center">19</TD>
-<TD ALIGN="right">Female</TD>
+<TD ALIGN="right"><i>Female</i></TD>
 </TR>
 <TR>
 <TD>Games</TD>
