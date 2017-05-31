@@ -1,7 +1,6 @@
-We have over 50 projects in the pipeline that we intend to do and publish. Unfortunately we don't reside in a perfect world and thus cannot do the projects as fast as we can due to commitments and time constraints. We however would be grateful for any help accorded in writing solutions for this Projects in languages other than C# & JavaScript.
+We have over 5! projects in the pipeline that we intend to do and publish. 
 
-A preview of what's to come.
-
+## <i>A preview of what's to come.</i>
 
 <TABLE ALIGN="center" BORDER="1" CELLPADDING="4">
 
@@ -72,3 +71,11 @@ A preview of what's to come.
 </TR>
 
 </TABLE>
+
+###Key
+
+I P - In Progress
+
+N Y S - Not Yet Started
+
+Unfortunately we don't reside in a perfect world and thus cannot do the projects as fast as we can due to commitments and time constraints. We however would be grateful for any help accorded in writing solutions for this Projects in languages other than C# & JavaScript.
