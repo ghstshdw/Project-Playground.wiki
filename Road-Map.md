@@ -5,13 +5,45 @@ A preview of what's to come.
 
 <TABLE ALIGN="center" BORDER="1" CELLPADDING="4">
 <TR>
-<TD>John</TD>
-<TD ALIGN="center">33</TD>
-<TD ALIGN="right">Male</TD>
+<TD>Categories</TD>
+<TD ALIGN="center">Projects</TD>
+<TD ALIGN="right">Status</TD>
 </TR>
 <TR>
 <TD>Mary</TD>
 <TD ALIGN="center">19</TD>
 <TD ALIGN="right">Female</TD>
 </TR>
+
+<TR>
+<TD>Mary</TD>
+<TD ALIGN="center">19</TD>
+<TD ALIGN="right">Female</TD>
+</TR>
+<TR>
+<TD>Mary</TD>
+<TD ALIGN="center">19</TD>
+<TD ALIGN="right">Female</TD>
+</TR>
+<TR>
+<TD>Mary</TD>
+<TD ALIGN="center">19</TD>
+<TD ALIGN="right">Female</TD>
+</TR>
+<TR>
+<TD>Mary</TD>
+<TD ALIGN="center">19</TD>
+<TD ALIGN="right">Female</TD>
+</TR>
+<TR>
+<TD><b>Graphics & Multimedia</b></TD>
+<TD ALIGN="center">19</TD>
+<TD ALIGN="right">Female</TD>
+</TR>
+<TR>
+<TD>Games</TD>
+<TD ALIGN="center">19</TD>
+<TD ALIGN="right">NYS</TD>
+</TR>
+
 </TABLE>
