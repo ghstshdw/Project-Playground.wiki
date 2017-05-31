@@ -1,5 +1,11 @@
-# Mark William
- I am a developer; Preferably the .Net Framework;
+# Mark William  
+### [Tweet Me!](https://twitter.com/williamharrat)
+***
+
+
+.Net Framework  + <strike> MEAN </strike>MEVN Stack 😀 
+
+V-ue.js
 
 {
 >I think deeply about things and I want others to do likewise;
